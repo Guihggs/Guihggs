@@ -6,7 +6,7 @@
 
 Transformo planilhas e bases operacionais em dados confiáveis, indicadores e ferramentas que as pessoas usam no dia a dia.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilhermealvesss/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilhermealvessantana/)
 
 </div>
 
@@ -44,7 +44,7 @@ Sistema para uma associação que presta serviços com tratores. Substituiu anos
 
 `PostgreSQL` `Supabase` `React` `Recharts`
 
-🔒 O código do sistema em uso é privado, porque guarda dados reais da associação.
+🔗 [Versão pública do banco, com dados fictícios](https://github.com/Guihggs/gestao-associacao-rural). O código do sistema em uso é privado.
 
 ### 🐍 Análise de inadimplência e receita por trator
 
@@ -57,6 +57,8 @@ Notebook que vai da planilha bruta aos gráficos, com dados 100% fictícios.
 - **Qualidade de dados:** o resultado da limpeza é conferido contra um gabarito.
 
 `Python` `pandas` `DuckDB` `SQL` `Jupyter`
+
+🔗 [Ver o repositório](https://github.com/Guihggs/analise-inadimplencia-receita)
 
 ## Tecnologias e ferramentas
 
