@@ -46,6 +46,21 @@ Sistema para uma associação que presta serviços com tratores. Substituiu anos
 
 🔗 [Versão pública do banco, com dados fictícios](https://github.com/Guihggs/gestao-associacao-rural). O código do sistema em uso é privado.
 
+### 🥩 Gestão de mercadinho e açougue
+
+Aplicativo para celular feito para uma loja de bairro. Registra vendas, fiado, compras, estoque e livro caixa, funciona sem internet e envia os dados quando o sinal volta.
+
+**O que demonstra**
+
+- **SQL:** curva ABC, média móvel de vendas, dias de estoque e idade do fiado com funções de janela, além de uma função de agregação própria para o custo médio.
+- **Modelagem:** estoque calculado a partir de movimentos que nunca são alterados, e custo guardado em cada venda para preservar o lucro da época.
+- **Qualidade de dados:** estoque, custo, fiado, caixa e lucro são calculados pelo aplicativo e pelo banco, e um teste confere se os dois batem.
+- **Sincronização:** fila de envio sem duplicar registros e regra no banco para edições feitas em celulares diferentes.
+
+`PostgreSQL` `Supabase` `TypeScript` `React` `IndexedDB`
+
+🔗 [Versão pública, com dados fictícios](https://github.com/Guihggs/gestao-mercadinho-acougue). O código do sistema original é privado.
+
 ### 🐍 Análise de inadimplência e receita por trator
 
 Notebook que vai da planilha bruta aos gráficos, com dados 100% fictícios.
